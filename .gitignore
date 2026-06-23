@@ -3,8 +3,6 @@ dist/
 *.tsbuildinfo
 web/dist/
 web/*.tsbuildinfo
-.env
-.env.*
 !.env.example
 auth.json
 .openclaude-profile.json
@@ -24,3 +22,4 @@ agent.log
 plan/
 .tmp
 temp_reference/
+config.bat

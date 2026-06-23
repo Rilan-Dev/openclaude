@@ -19,6 +19,8 @@ import logging
 import os
 from typing import AsyncIterator
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 ATOMIC_CHAT_BASE_URL = os.getenv("ATOMIC_CHAT_BASE_URL", "http://127.0.0.1:1337")
 

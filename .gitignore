@@ -24,3 +24,5 @@ agent.log
 plan/
 .tmp
 temp_reference/
+.env
+.env.*

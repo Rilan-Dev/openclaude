@@ -24,6 +24,6 @@ agent.log
 plan/
 .tmp
 temp_reference/
-.vscode
 
 ComponentsMigrations
+config.bat

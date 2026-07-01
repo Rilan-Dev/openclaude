@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro check && astro build",
+    "dev": "node init && astro dev",
+    "build": "node init && astro check && astro build",
     "preview": "astro preview",
     "typecheck": "astro check"
   },
